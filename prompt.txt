@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "Kitchen Perfumery: The Inspired-by Santal 33 Formula" (u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2): a concise DIY fragrance formula with top, heart and base notes in grams, a dilution ratio, mixing and maceration steps, and a patch-test safety note, written by main.py to /output/entry.txt within the 1–1000 character gate.
